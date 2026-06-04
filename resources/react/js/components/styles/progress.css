@@ -1,0 +1,35 @@
+.step-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.step-dot {
+    width: 35px;
+    height: 35px;
+    background: #ddd;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.step-dot.active {
+    background: #5856d6;
+    color: white;
+}
+
+.step-line {
+    flex-grow: 1;
+    height: 5px;
+    background: #ddd;
+    transition: 0.3s;
+}
+
+.step-dot.active + .step-line {
+    background: #5856d6;
+}

@@ -1,0 +1,29 @@
+.copy-pointer {
+    cursor: pointer;
+}
+
+.copy-pointer:hover {
+    color: #5856d6;
+}
+
+.password-display {
+    display: none;
+    float: right;
+}
+
+.hide-normal {
+    display: none;
+}
+
+.show-more-tr {
+    cursor: pointer !important;
+}
+
+.show-more-tr:hover > td {
+    background: #5856d6 !important;
+    color: #fff !important;
+}
+
+.show-more-tr-details {
+    display: none;
+}
